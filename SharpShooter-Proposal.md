@@ -12,3 +12,4 @@ The project will also have a production readme and an instructional start screen
 This will be a single screen game application, with links to my GitHub and LinkedIn pages.
 Game controls will include a start a stop and a restart button.  
 
+![](/images/wireframe.png)
